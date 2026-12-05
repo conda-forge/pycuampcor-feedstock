@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pycuampcor
-  version: "2.3.0"
+  version: "2.3.1"
   # keep a plain integer here: the bot bumps it for rebuilds
   build: 0
   # cuda builds get a higher build number so that they are preferred where the
@@ -17,7 +17,7 @@ package:
 
 source:
   url: https://github.com/earthdef/cuAmpcor/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 432df76f19169cda224e72a034cb662922363bad0b3ec9029ee61fd1a95337ba
+  sha256: 9950ef7064d1f2037b6ba4a4ca95ad0e60983791bb8331ed573d8faa7bc85e26
 
 build:
   number: ${{ build + build_offset }}
